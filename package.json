@@ -1,0 +1,33 @@
+{
+  "name": "alipay-mcp-server",
+  "version": "1.0.0",
+  "description": "Alipay Payment MCP Server -- Empower AI agents with real payment capabilities. 3 env vars, zero certificates.",
+  "keywords": ["mcp", "alipay", "payment", "alipay-mcp", "ai-payment", "model-context-protocol", "mcp-server", "agent-payment"],
+  "license": "MIT",
+  "author": "XiaoMimi <82216678@qq.com>",
+  "homepage": "https://github.com/nichangshou/alipay-mcp-server",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nichangshou/alipay-mcp-server.git"
+  },
+  "mcp": {
+    "server": {
+      "command": "python",
+      "args": ["alipay_mcp_server.py"],
+      "env": {
+        "ALIPAY_APP_ID": "<your_app_id>",
+        "ALIPAY_APP_PRIVATE_KEY": "<your_private_key_pem>",
+        "ALIPAY_ALIPAY_PUBLIC_KEY": "<alipay_public_key>",
+        "ALIPAY_SANDBOX": "true"
+      }
+    }
+  },
+  "files": [
+    "alipay_mcp_server.py",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}
